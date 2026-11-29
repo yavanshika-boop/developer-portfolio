@@ -1,0 +1,22 @@
+======================================
+System Information Report
+Name: Avanshika Yadav
+Roll Number: 2601010044
+Date: Sun Nov 29 18:04:36 IST 2026
+======================================
+
+CPU Information:
+CPU Model: Apple M2
+CPU Cores: 8
+
+Memory Information:
+Total Memory: 8.00 GB
+PhysMem: 7528M used (1244M wired, 1648M compressor), 91M unused.
+
+Top 3 Processes by CPU:
+  691 /System/Library/  12.8
+  700 /System/Library/  11.5
+  444 /usr/libexec/run  11.5
+  904 /System/Applicat  10.9
+
+Report generated successfully.
