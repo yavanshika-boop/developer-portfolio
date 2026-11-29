@@ -1,262 +1,263 @@
-
 # K.R. MANGALAM UNIVERSITY
-## B.Tech CSE – Personalised Six-Semester Learning Roadmap
+# B.TECH CSE — PERSONAL SIX-SEMESTER LEARNING ROADMAP
 
-**Student:** Avanshika Yadav  
-**Current Semester:** Semester 1  
-**Chosen Specialisation:** Track A – Software / Full-Stack Development  
-**Planned Mentor:** Yashasvi  
-**Personal Project:** Student Study Planner
+## 1. Starting Point Assessment
 
----
-
-## 1. Starting Skill Assessment
-
-| Technical Skill | Current Level |
+| Technical Skill | Current Proficiency |
 |---|---|
-| Python | 2 – Beginner |
-| Linux / Bash | 2 – Beginner |
-| Git / GitHub | 2 – Beginner |
-| DSA | 1 – No Knowledge |
-| Databases | 1 – No Knowledge |
-| Web Development | 2 – Beginner |
+| Python | 2 - Beginner |
+| Linux / Bash | 1 - Beginner |
+| Git / GitHub | 2 - Beginner |
+| Data Structures & Algorithms | 1 - Beginner |
+| Databases | 1 - Beginner |
+| Web Development | 2 - Beginner |
 
-My current goal is to strengthen programming fundamentals and gradually develop practical software development skills.
+**Chosen Specialisation:** Track A — Software / Full-Stack Development
+
+**Career Objective:** Become an industry-ready Full-Stack Developer and secure a technical internship before graduation.
+
+**Mentor:** Yashasvi
 
 ---
 
-## SEMESTER 1 – FOUNDATIONS (CURRENT)
+## SEMESTER 1 — FOUNDATIONS (CURRENT)
 
-### University Subjects
-- Python
-- CS Fundamental
-- Design Thinking
-- Mathematics
-- Web Development
-- Physics
-
-### Core Skills
+### Core Technical Skills
 - Python programming fundamentals
-- Variables, loops, conditions and functions
-- Basic HTML and CSS
 - Linux terminal commands
 - Git and GitHub basics
-- Binary number systems and computer fundamentals
+- HTML, CSS and JavaScript fundamentals
+- Binary number systems
+- Computational thinking and problem-solving
+
+### Academic Subjects
+- Python Programming
+- Mathematics
+- Engineering Physics
+- Computational Thinking
+- Web Development
 
 ### Projects
-- CSE103 Lab Portfolio
-- GitHub Profile README
-- Student Study Planner – initial design and basic prototype
+1. CSE103 Lab Portfolio
+2. GitHub Profile README
+3. Student Performance Analysis and Report Card Generator using Python
 
 ### Certifications
-- HackerRank Python (Basic) certification
-- Complete introductory Python practice
+- HackerRank Python (Basic)
 
-### Platforms
-- HackerRank – 30+ Python problems
-- freeCodeCamp – introductory HTML and CSS
-- GitHub – maintain lab repositories
-
-### Weekly Habit
-- 2–3 hours of additional technical learning every week.
-- Practise Python regularly.
-- Upload completed lab work to GitHub.
+### Learning Platforms
+- HackerRank
+- GitHub
+- freeCodeCamp
 
 ### Three Monthly Targets
-1. Month 1: Complete 15 Python practice problems and revise programming fundamentals.
-2. Month 2: Build basic HTML/CSS pages and practise Git/GitHub commands.
-3. Month 3: Complete the first working prototype of the Student Study Planner and upload it to GitHub.
+1. Complete at least 20 beginner-level Python problems.
+2. Upload at least two academic projects or lab assignments to GitHub with proper README files.
+3. Learn 15 Linux commands and practise Git add, commit and push.
+
+### Weekly Learning Habit
+Spend 2–3 hours every week learning technical skills beyond scheduled college classes.
 
 ---
 
-## SEMESTER 2 – CORE COMPUTER SCIENCE
+## SEMESTER 2 — CORE COMPUTER SCIENCE
 
-### Subjects
-Follow the official university Semester 2 curriculum and update this section when subjects are confirmed.
-
-### Core Skills
+### Core Technical Skills
 - Data Structures and Algorithms
 - Arrays, linked lists, stacks and queues
-- Trees and basic searching/sorting
-- Python OOP
+- Python Object-Oriented Programming
 - C++ programming fundamentals
-- Problem-solving techniques
+- Searching and sorting algorithms
 
 ### Projects
 - DSA Implementation Repository
-- Implement at least five data structures from scratch.
-- Improve Student Study Planner features.
+- Student Record Management System
 
 ### Certifications
-- NPTEL Introduction to Programming in Python, if available.
+- NPTEL Introduction to Programming in Python (if available)
 
-### Platforms
-- LeetCode – 50 Easy problems target
-- GeeksforGeeks DSA practice
-- HackerRank problem solving
+### Learning Platforms
+- LeetCode
+- GeeksforGeeks
+- HackerRank
 
-### Target
-Build confidence in programming logic and fundamental data structures.
+### Targets
+- Solve 50 beginner-level coding problems.
+- Implement at least five data structures.
+- Develop confidence in Python OOP and problem-solving.
 
 ---
 
-## SEMESTER 3 – INTERMEDIATE DEVELOPMENT
+## SEMESTER 3 — INTERMEDIATE DEVELOPMENT
 
-### Subjects
-Follow the official university Semester 3 curriculum and update this section when subjects are confirmed.
-
-### Core Skills
-- Database Management Systems
-- MySQL and SQL queries
+### Core Technical Skills
 - HTML, CSS and JavaScript
-- SQL joins and indexes
+- MySQL and database management
+- SQL queries, joins and relationships
 - Operating Systems fundamentals
 - Computer Networks fundamentals
 
 ### Projects
-- Student Record Management System using Python and MySQL.
-- Develop a database-backed Student Study Planner.
+- Personal Portfolio Website
+- Student Database Management System
 
 ### Certifications
-- freeCodeCamp Responsive Web Design certification.
-- Google IT Support Certificate, if feasible.
+- freeCodeCamp Responsive Web Design Certification
 
-### Platforms
-- HackerRank SQL
+### Learning Platforms
 - freeCodeCamp
-- LeetCode
-
-### Target
-Develop a strong understanding of databases and web development.
-
----
-
-## SEMESTER 4 – INTERMEDIATE TO ADVANCED
-
-### Subjects
-Follow the official university Semester 4 curriculum and update this section when subjects are confirmed.
-
-### Core Skills
-- Flask or Django framework
-- REST API development
-- Advanced JavaScript
-- Software Engineering
-- Design and Analysis of Algorithms
-- Backend development fundamentals
-
-### Projects
-- Full-stack Task Manager application.
-- Add authentication and database integration to the Student Study Planner.
-
-### Certifications
-- AWS Cloud Practitioner Essentials – AWS Skill Builder.
-
-### Platforms
-- LeetCode – 30 Medium problems target
-- HackerRank Problem Solving
+- HackerRank SQL
 - GitHub
 
-### Career Target
-- Prepare a technical resume.
-- Start applying for internships.
-- Connect with developers and seniors.
+### Targets
+- Build one responsive website.
+- Complete basic SQL practice.
+- Understand database design and frontend development.
 
 ---
 
-## SEMESTER 5 – SPECIALISATION
+## SEMESTER 4 — ADVANCED DEVELOPMENT
 
-### Selected Track: A – Software / Full-Stack Development
+### Core Technical Skills
+- Python Flask or Django
+- REST API development
+- JavaScript advanced concepts
+- Database integration
+- Software Engineering
+- Design and Analysis of Algorithms
 
-### Core Skills
+### Projects
+- Full-Stack Task Manager Application
+- BusBuddy — College Bus Tracking Application
+
+### Certifications
+- AWS Cloud Practitioner Essentials
+
+### Learning Platforms
+- LeetCode
+- GitHub
+- AWS Skill Builder
+
+### Targets
+- Complete one functional full-stack application.
+- Solve 30 LeetCode problems.
+- Prepare a technical resume and begin internship applications.
+
+---
+
+## SEMESTER 5 — SPECIALISATION
+
+### Chosen Track: A — Software / Full-Stack Development
+
+### Core Technical Skills
 - React.js
 - Node.js
 - Express.js
 - MongoDB
 - REST APIs
-- Authentication and authorisation
 - Docker fundamentals
-- Responsive web design
+- Application deployment
 
 ### Projects
-- Complete Student Study Planner as a full-stack application.
-- Build a second full-stack project with deployment and documentation.
-- Host live demos of projects.
+- Develop two full-stack applications.
+- Deploy projects with proper documentation.
+- Contribute to at least one open-source project.
 
 ### Certifications
-- Meta Front-End Developer Professional Certificate (Coursera), subject to time and budget.
+- Meta Front-End Developer Professional Certificate (Coursera)
 
-### Career Target
-- Complete a two-month internship if available.
-- Improve coding interview skills.
-- Build a professional GitHub portfolio.
+### Career Targets
+- Secure a two-month technical internship.
+- Improve coding and problem-solving skills.
+- Build a professional developer portfolio.
 
 ---
 
-## SEMESTER 6 – INDUSTRY READY
+## SEMESTER 6 — INDUSTRY READY
 
-### Subjects
-Follow the official university Semester 6 curriculum and update this section when subjects are confirmed.
-
-### Core Skills
+### Core Technical Skills
 - Advanced full-stack development
-- Software testing and debugging
-- Application deployment
 - System design fundamentals
-- Interview preparation
-- Professional communication
+- Software testing and debugging
+- Technical interview preparation
+- Deployment and project management
 
 ### Capstone Project
-Develop a major team project with 3–4 members under faculty or industry mentorship.
+Develop a major full-stack application with a team of 3–4 students under faculty or industry mentorship.
 
-### Portfolio
+### Portfolio Goals
 - Maintain at least five quality GitHub repositories.
 - Pin the best projects on GitHub.
-- Complete project documentation.
-- Maintain an updated LinkedIn profile and resume.
+- Update LinkedIn profile.
+- Prepare a professional resume.
+- Document all major projects.
 
-### Placement Preparation
-- Solve 100+ LeetCode problems overall.
-- Practise technical and HR interviews.
-- Participate in mock interviews.
-- Apply for software developer and full-stack developer roles.
+### Career Targets
+- Apply for software developer positions.
+- Participate in technical and HR mock interviews.
+- Secure a campus placement or off-campus opportunity before graduation.
 
-### Final Career Goal
-Become placement-ready for an entry-level Software Developer or Full-Stack Developer role before graduation.
+---
+
+## PERSONAL PROJECT
+
+### Project Name: Student Performance Analysis and Report Card Generator
+
+**Domain:** Education
+
+**Description:**
+
+Develop a Python-based application that analyses students' academic performance using examination scores. The application will calculate marks, percentages, grades and performance summaries and generate student report cards.
+
+**Technologies:**
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- CSV datasets
+
+**Future Improvements:**
+- Add a graphical user interface.
+- Integrate a MySQL database.
+- Develop a web-based version using Flask.
+- Add visual performance dashboards.
+
+**Objective:** Develop practical programming, data analysis and problem-solving skills through a real-world educational project.
+
+---
+
+## MENTORSHIP PLAN
+
+**Mentor:** Yashasvi
+
+Plan to approach Yashasvi for guidance regarding:
+- Programming and technical skill development.
+- GitHub repository management.
+- Project building and documentation.
+- Internship preparation and career guidance.
 
 ---
 
 ## KEY MILESTONES
 
-| Semester | Expected Milestone |
+| Semester | Expected Achievement |
 |---|---|
-| Semester 1 | GitHub profile, Python fundamentals and first project prototype |
-| Semester 2 | 50 LeetCode Easy problems and DSA repository |
-| Semester 3 | SQL knowledge and database project |
-| Semester 4 | Full-stack mini-project and internship applications |
-| Semester 5 | Two specialisation projects and internship experience |
-| Semester 6 | Capstone project, polished portfolio and placement preparation |
+| Semester 1 | GitHub profile, Python fundamentals and first project |
+| Semester 2 | 50 coding problems and DSA repository |
+| Semester 3 | Portfolio website and database project |
+| Semester 4 | Full-stack project and internship applications |
+| Semester 5 | Internship and two specialisation projects |
+| Semester 6 | Capstone project, placement preparation and professional portfolio |
 
 ---
 
-## PERSONAL DEVELOPMENT PLAN
+## FINAL CAREER GOAL
 
-**Personal Project:** Student Study Planner
+Become an industry-ready Full-Stack Developer with strong programming fundamentals, practical project experience, a professional GitHub portfolio and internship experience by the completion of Semester 6.
 
-I want to build a website that helps students organise their daily study schedules, assignments, deadlines and academic goals. I will initially develop it using HTML, CSS and JavaScript, then gradually add backend functionality, database integration and user authentication.
+**Roadmap Review:** At the beginning of every semester.
 
-**Planned Mentor:** Yashasvi
+**University:** K.R. Mangalam University
 
-I plan to approach Yashasvi for guidance regarding programming, project development, technical learning resources and career preparation.
-
-**Long-Term Career Goal:** Full-Stack Software Developer.
-
-**GitHub Portfolio:** I will regularly upload my coding exercises, lab assignments and completed projects to my GitHub portfolio repository.
-
----
-
-## ROADMAP REVIEW
-
-I will review and update this roadmap at the beginning of every semester according to my academic progress, interests, university subjects and career goals.
-
-**Last Updated:** November 2026
+**Programme:** B.Tech Computer Science and Engineering
 
