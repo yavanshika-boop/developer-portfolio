@@ -44,3 +44,51 @@
 - Apply for jobs and graduate opportunities.
 
 - Prepare for technical interviews.
+
+---
+
+## Personal Project
+
+### Student Performance Analysis and Report Card Generator
+**Domain:** Education
+
+Develop a Python-based application that analyses students' examination scores, calculates marks, percentages and grades, and generates student report cards.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, CSV datasets.
+
+**Future improvements:**
+- Add a graphical user interface.
+- Integrate a MySQL database.
+- Develop a web version using Flask.
+- Add performance dashboards.
+
+**Objective:** Develop practical programming, data analysis, and problem-solving skills through a real-world educational project.
+
+## Mentorship Plan
+**Mentor:** Yashasvi
+
+Seek guidance regarding:
+- Programming and technical skill development.
+- GitHub repository management.
+- Project building and documentation.
+- Internship preparation and career guidance.
+
+## Key Milestones
+
+| Semester | Expected Achievement |
+|---|---|
+| Semester 1 | GitHub profile, Python fundamentals and first project |
+| Semester 2 | 50 coding problems and DSA repository |
+| Semester 3 | Portfolio website and database project |
+| Semester 4 | Full-stack project and internship applications |
+| Semester 5 | Internship and two specialization projects |
+| Semester 6 | Capstone project, placement preparation and professional portfolio |
+
+## Final Career Goal
+Become an industry-ready Full-Stack Developer with strong programming fundamentals, practical project experience, a professional GitHub portfolio, and internship experience by the completion of Semester 6.
+
+**Roadmap Review:** At the beginning of every semester.
+
+**University:** K.R. Mangalam University  
+**Programme:** B.Tech Computer Science and Engineering
+
