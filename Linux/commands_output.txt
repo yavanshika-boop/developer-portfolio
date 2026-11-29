@@ -1,0 +1,119 @@
+===== ls -la ~ =====
+total 112
+drwxr-x---+  36 avanshikayadav  staff   1152 29 Nov 15:19 .
+drwxr-xr-x    6 root            admin    192 26 Sep 00:51 ..
+-r--------    1 avanshikayadav  staff      7 29 Aug  2023 .CFUserTextEncoding
+drwx------@   5 avanshikayadav  staff    160 28 Jul 00:07 .copilot
+-rw-r--r--@   1 avanshikayadav  staff     16  6 Jul  2025 .dev
+-rw-r--r--@   1 avanshikayadav  staff  20484 29 Nov 11:47 .DS_Store
+drwxr-xr-x    2 avanshikayadav  staff     64  8 Aug 13:35 .frameio
+-rw-r--r--@   1 avanshikayadav  staff      0 15 Jul 20:14 .gitconfig
+drwxr-xr-x    5 avanshikayadav  staff    160 30 Aug  2023 .idlerc
+drwxr-x---@   5 avanshikayadav  staff    160 16 Jul 02:59 .idm
+-rw-------    1 avanshikayadav  staff     20 29 Nov 14:15 .lesshst
+drwxr-xr-x@   5 avanshikayadav  staff    160  6 Jul  2025 .Links
+-rw-r--r--@   1 avanshikayadav  staff     84 17 May  2025 .nomedia
+drwx------+  10 avanshikayadav  staff    320 29 Nov 11:46 .Trash
+drwxr-xr-x@   3 avanshikayadav  staff     96  6 Jul  2025 .udDHFY8K4Eqg
+drwxr-xr-x@   5 avanshikayadav  staff    160 26 Jun 21:54 .vscode
+drwxr-xr-x@   3 avanshikayadav  staff     96 26 Jun 21:54 .vscode-shared
+-rw-r--r--    1 avanshikayadav  staff    830 26 Jun 20:27 .zprofile
+-rw-r--r--    1 avanshikayadav  staff    664 17 Feb  2026 .zprofile.pysave
+-rw-------    1 avanshikayadav  staff   6928 29 Nov 15:19 .zsh_history
+drwx------   16 avanshikayadav  staff    512 29 Nov 15:19 .zsh_sessions
+drwx------@   5 avanshikayadav  staff    160  3 Nov  2024 Applications
+drwxr-xr-x    2 avanshikayadav  staff     64  4 Nov 20:39 Creative Cloud Files  avanshikayadav501@gmail.com 378280C96A3E33870A495CD5@AdobeID
+drwxr-xr-x    2 avanshikayadav  staff     64  8 Aug 16:47 Creative Cloud Files (archived) (1)
+drwxr-xr-x    6 avanshikayadav  staff    192 29 Nov 08:46 cse103-lab-LAB3
+drwx------@  21 avanshikayadav  staff    672 29 Nov 15:32 Desktop
+drwxr-xr-x   10 avanshikayadav  staff    320 29 Nov 13:53 developer-portfolio
+drwx------@   8 avanshikayadav  staff    256  4 Nov 20:58 Documents
+drwx------@ 718 avanshikayadav  staff  22976 29 Nov 14:43 Downloads
+drwx------@ 115 avanshikayadav  staff   3680  1 Oct 11:28 Library
+drwx------   14 avanshikayadav  staff    448 11 Aug 23:01 Movies
+drwx------+   7 avanshikayadav  staff    224  4 Dec  2025 Music
+drwxr-xr-x   10 avanshikayadav  staff    320 29 Nov 09:34 my_first_repo
+lrwxr-xr-x    1 avanshikayadav  staff     60 18 Sep  2023 OneDrive -> /Users/avanshikayadav/Library/CloudStorage/OneDrive-Personal
+drwx------+   7 avanshikayadav  staff    224 13 Dec  2025 Pictures
+drwxr-xr-x+   4 avanshikayadav  staff    128 29 Aug  2023 Public
+
+===== ps aux | head -10 =====
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+avanshikayadav     647   5.3  0.3 489024336  28480   ??  S     7:25AM  17:30.16 /System/Library/CoreServices/MenuBarAgent.app/Contents/MacOS/MenuBarAgent
+avanshikayadav    1024   4.8  0.5 548265248  44864   ??  S     7:26AM  29:40.05 /Applications/Utilities/Adobe Creative Cloud/ACC/Creative Cloud.app/Contents/MacOS/../Frameworks/Creative Cloud UI Helper (Renderer).app/Contents/MacOS/Creative Cloud UI Helper (Renderer) --type=renderer --locales-dir-path=/Library/Application Support/Adobe/Adobe Desktop Common/CEFChromium Embedded Framework.framework/Resources --log-severity=warning --user-agent=Mozilla/5.0 (Macintosh; Apple Silicon27_0_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.190 Safari/537.36 CreativeCloud/6.11.0.479 --user-data-dir=/Users/avanshikayadav/Library/Application Support/CEF/User Data --no-sandbox --autoplay-policy=no-user-gesture-required --log-file=/Users/avanshikayadav/Library/Logs/CreativeCloud/ACC/CEF.log --js-flags=--expose-gc --lang=en --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=6 --time-ticks-at-unix-epoch=-1795917311747946 --launch-time-ticks=51420678 --shared-files --field-trial-handle=1718379636,r,3870718160742536013,3280573837303611153,262144 --disable-features=BackForwardCache,DocumentPictureInPictureAPI
+_windowserver      412   2.8  0.8 489737088  68496   ??  Rs    7:25AM  73:56.48 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+_coreaudiod        550   2.5  0.1 488859920  10320   ??  Ss    7:25AM   8:40.63 /usr/sbin/coreaudiod
+_mds_stores        490   1.7  0.5 495272384  37760   ??  Ss    7:25AM   2:21.21 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+avanshikayadav    8664   1.2  0.2 488838880  18192   ??  S     3:33PM   0:00.15 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+avanshikayadav     670   1.2  1.4 540185104 119040   ??  S     7:25AM   7:57.68 /Applications/Spotify.app/Contents/MacOS/Spotify
+avanshikayadav    6094   1.2  0.7 489351632  56944   ??  S    11:56AM   1:22.68 /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+_driverkit         531   1.1  0.4 488797648  36592   ??  Ss    7:25AM   7:45.88 /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN com.apple.bcmwlan 0x100000b42 com.apple.DriverKit-AppleBCMWLAN
+
+===== df -h =====
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s1s1   228Gi    13Gi    30Gi    30%    484k  315M    0%   /
+devfs            200Ki   200Ki     0Bi   100%     692     0  100%   /dev
+/dev/disk3s6     228Gi   3.0Gi    30Gi    10%       3  315M    0%   /System/Volumes/VM
+/dev/disk3s2     228Gi    10Gi    30Gi    26%    1.3k  315M    0%   /System/Volumes/Preboot
+/dev/disk3s4     228Gi    53Mi    30Gi     1%     112  315M    0%   /System/Volumes/Update
+/dev/disk1s2     500Mi   6.0Mi   478Mi     2%       1  4.9M    0%   /System/Volumes/xarts
+/dev/disk1s1     500Mi   6.0Mi   478Mi     2%      35  4.9M    0%   /System/Volumes/iSCPreboot
+/dev/disk1s3     500Mi   5.0Mi   478Mi     2%      69  4.9M    0%   /System/Volumes/Hardware
+/dev/disk3s5     228Gi   169Gi    30Gi    85%    1.5M  315M    0%   /System/Volumes/Data
+map auto_home      0Bi     0Bi     0Bi   100%       0     0     -   /System/Volumes/Data/home
+/dev/disk3s3     228Gi   2.9Gi    30Gi     9%     132  315M    0%   /Volumes/Recovery
+
+===== Memory information (macOS equivalent of free -h) =====
+The system has 8589934592 (524288 pages with a page size of 16384).
+
+Stats: 
+Pages free: 5200 
+Pages purgeable: 1823 
+Pages purged: 9797271 
+
+Swap I/O:
+Swapins: 223893 
+Swapouts: 392256 
+
+Page Q counts:
+Pages active: 91058 
+Pages inactive: 90128 
+Pages speculative: 298 
+Pages throttled: 0 
+Pages wired down: 84134 
+
+Compressor Stats:
+Pages used by compressor: 216794 
+Pages decompressed: 40354357 
+Pages compressed: 48326476 
+
+File I/O:
+Pageins: 16409279 
+Pageouts: 63107 
+
+System-wide memory free percentage: 38%
+
+===== vm_stat =====
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     5184.
+Pages active:                                  91059.
+Pages inactive:                                90137.
+Pages speculative:                               304.
+Pages throttled:                                   0.
+Pages wired down:                              84134.
+Pages purgeable:                                1823.
+"Translation faults":                      205028926.
+Pages copy-on-write:                         1293644.
+Pages zero filled:                         117757892.
+Pages reactivated:                          56334882.
+Pages purged:                                9797271.
+File-backed pages:                             66972.
+Anonymous pages:                              114528.
+Pages stored in compressor:                   429264.
+Pages occupied by compressor:                 216794.
+Decompressions:                             40354357.
+Compressions:                               48326476.
+Pageins:                                    16409288.
+Pageouts:                                      63107.
+Swapins:                                      223893.
+Swapouts:                                     392256.
